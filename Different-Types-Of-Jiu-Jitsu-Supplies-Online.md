@@ -10,6 +10,6 @@ As a first step you must get information about all the activities coming under t
 
 •	Kung Fu is most famous and widely used martial arts practices. It is seen often on television and movies. It comprises of visually appealing display of kicks, strikes, punches, and throws. It is very physically demanding forms of martial arts. 
 
-•	[Jiu Jitsu no Gi Clothing](https://kinjisan.com/collections/bjj-kimonos) is Japanese martial arts. It is mandatory to wear its outfit Jiu Jitsu Gis as it is well known that Brazilian Jiu Jitsu is very dangerous to play devoid of its protective uniform.  This uniform is essential to wear by those who are going to do it for the first time and even for those who are experienced fighters. 
+•	Ji Jitsu is Japanese martial arts. It is mandatory to wear its outfit [Jiu Jitsu Gis](https://kinjisan.com/collections/bjj-kimonos) as it is well known that Brazilian Jiu Jitsu is very dangerous to play devoid of its protective uniform.  This uniform is essential to wear by those who are going to do it for the first time and even for those who are experienced fighters. 
 
 For quality outfits you can visit Kinji San Martial Arts Supplies store and acquire most affordable gear that is first class in quality.
